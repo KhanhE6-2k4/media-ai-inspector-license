@@ -1,0 +1,1 @@
+# media-ai-inspector-license
